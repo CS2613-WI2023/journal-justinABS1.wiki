@@ -156,7 +156,30 @@ comment
 Comments are ignored, and will not be executed:
 ## Data Structures & Libraries
 structures:
-Arrays
+### **Arrays**
+
+An array is a data structure that allows a variable to hold more than 1 value, arrays in JavaScript can hold a mixture of different types of variables (integers, strings, etc)
+
+We can access information within the array through its indices. An indice is simply the position of a cell that is found within the array.
+
+
+![Example of an Array](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.geeksforgeeks.org%2Farray-data-structure%2F&psig=AOvVaw3Hfxxm0tA5IG2YXzWJ_bgw&ust=1676146915320000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCLiL0P3ji_0CFQAAAAAdAAAAABAE)
+```js
+// defining an array
+var arr = []; // array is currently empty
+var car1 = "Toyota";
+var car2 = "Honda";
+arr[0] = car1 // setting the first indice of the array to the value of the variable in "car1"
+
+```
+We can add elements to array by using the push() method
+```js
+var arr = ["Toyota","Honda"] // Initializing the array with 2 elements
+arr.push("Ford") // Adding "Ford" to the end of the array
+var arrayLength = arr.length() // This method returns the amount of elements in the array, in this case it would return 3
+```
+
+
 Hash table/map
 linked list
 trees
