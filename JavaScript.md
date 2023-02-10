@@ -255,7 +255,9 @@ JavaScript has lots of useful libraries, here is a list of some popular librarie
 * Animate On Scroll library.
 
 ## Supported Paradigms
-test
+ async programming
+ oop
+functional programming
 ## Under the Hood
 talk about use of semi-colons
 ## References 
