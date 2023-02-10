@@ -78,14 +78,52 @@ Unlike var, let can be updated but cannot be re-declared
 ```
 ### Primitive Data Types
 JavaScript offers seven primitive data types
-* **string** fsdfsfsdfsdf
-* number
-* bigint
-* boolean
-* undefined
-* symbol
-* null
+* **string** 
 
+    A string in JS is simply a sequence of characters.
+    ```js
+    var x = "Hello World";
+    var y = 'Hello Friends';
+    ```
+* **number**
+
+    In JavaScript numbers are represented in the IEEE-754 format
+    ```js
+    123 // an example of an integer
+    123.123// an example of a floating-point number
+    0b1110// binary example of 13
+    0o377// octal example of 255
+    0xFF// hexadecimal example of 255
+    ```
+* **bigint**
+
+    Used for very large numbers
+* **boolean**
+
+    can take the values of either -> true or false
+    these values determine which sections of code to execute
+    ```js
+    var a = true
+    if(a == true){
+        console.log("a is true");
+    }else{
+        console.log("a is false");
+    }
+
+    ```
+* **undefined**
+
+      
+    The value 'undefined' is automatically assigned to variables that have just been declared. Undefined is also returned when object properties are accessed and don't exist. 
+    ```js
+    let variable; // declared but not defined -> will hold value of 'undefined'
+    ```
+* symbol
+* **null**
+
+    A null value is a reference that points to a nonexistant/invalid object.
+    
+    >In JavaScript, null is marked as one of the primitive values, because its behavior is seemingly primitive. However, when using the typeof operator, it returns "object".
 other stuff to talk about in syntax -> primitive data types
 
 
@@ -112,3 +150,7 @@ https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/
 https://sentry.io/answers/difference-between-let-and-var-in-javascript/
 
 https://en.wikibooks.org/wiki/JavaScript/Automatic_semicolon_insertion
+
+https://developer.mozilla.org/en-US/docs/Glossary/Primitive
+
+https://developer.mozilla.org/en-US/docs/Glossary/Null
