@@ -1,4 +1,4 @@
 # Welcome to the journal-justinABS1 wiki!
 
-# JavaScript
+# [JavaScript](https://github.com/CS2613-WI2023/journal-justinABS1/wiki/JavaScript)
 
