@@ -1,8 +1,114 @@
+What is JavaScript? JavaScript is a lightweight, weakly typed scripting/programming language. JavaScript enables programmers to implement complex functionality to webpages. JavaScript is mostly likely what is being used when a webpage is displaying updates, animated graphics, etc. (I.E most things that are not static on a webpage).
+
 ##  Syntax & Semantics
-test
+### Declaring Variables
+In JavaScript there are multiple ways to declare a variable based on what you need to do with said variable.
+* `const a;`
+* `var a;`
+* `let a;`
+* `a;`
+
+Now as we can see there are multiple ways to declare variables in JavaScript, how can we tell when to use `const/var/let?`
+
+1. const
+***
+
+Const is going to be used to declare a variable with a constant value. Variables declared with const **cannot** be updated or re-declared.
+```js
+const sayHello = "Hello my friend";
+sayHello = "Bonjour mon ami"; //error: Assignment to constant variable. 
+```
+```js
+const sayHello = "Hello my friend";
+const sayHello = "Bonjour mon ami"; //error: Identifier 'sayHello ' has already been declared
+```
+2. var
+***
+Variables that are declared by var are only available throughout the function what they were declared within. 
+```js
+    var testVariable = "Hello friend";
+    
+    function testFunction() {
+        var greetings = "Hello Sir";
+    }
+    console.log(greetings); // error: greetings is not defined
+```
+The variable greetings is declared within the function and can only be called within the function. 
+```js
+    var testVariable = "Hello friend";
+    
+    function testFunction() {
+        var greetings = "Hello Sir";
+        console.log(greetings); // Hello Sir
+    }
+    testFunction();
+    console.log(testVariable); // Hello Friend
+```
+Variables declared with var can also be re-declared and updated.
+```js
+    var greeter = "hey hi";
+    var greeter = "say Hello instead";
+```
+
+3. let
+***
+Variables declared by let are only available within the block they have been defined within.
+The following code examples are taken from [freeCodeCamp](https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/)
+
+```js
+ let greeting = "say Hi";
+   let times = 4;
+
+   if (times > 3) {
+        let hello = "say Hello instead";
+        console.log(hello);// "say Hello instead"
+    }
+   console.log(hello) // hello is not defined
+```
+Unlike var, let can be updated but cannot be re-declared
+```js
+   // This works 
+   let greeting = "say Hi";
+   greeting = "say Hello instead";
+```
+```js
+   // this will not work
+    let greeting = "say Hi";
+    let greeting = "say Hello instead"; // error: Identifier 'greeting' has already been declared
+```
+### Primitive Data Types
+JavaScript offers seven primitive data types
+* **string** fsdfsfsdfsdf
+* number
+* bigint
+* boolean
+* undefined
+* symbol
+* null
+
+other stuff to talk about in syntax -> primitive data types
+
+
+
+
+
+
+
+**Note:**
+We can see in the above example, that we do not need to specify the type of variable. This is because JavaScript(JS) is a weakly typed language.
+
+
+
 ## Data Structures & Libraries
 test
 ## Supported Paradigms
 test
 ## Under the Hood
-test
+talk about use of semi-colons
+## References 
+
+https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/
+
+https://sentry.io/answers/difference-between-let-and-var-in-javascript/
+
+https://en.wikibooks.org/wiki/JavaScript/Automatic_semicolon_insertion
