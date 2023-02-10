@@ -135,6 +135,25 @@ JavaScript offers seven primitive data types:
     
     >In JavaScript, null is marked as one of the primitive values, because its behavior is seemingly primitive. However, when using the typeof operator, it returns "object".
 
+### Commenting
+Commenting in JavaScript is done by using "//". Any code after the double slashes will not execute. Blocks of code can be commented as /* */ and anything within the block will not be executed
+Basic Example:
+```js
+var x = 6;
+// console.log(x) This will not execute
+```
+Commenting blocks of text
+```js
+/*
+This
+is
+a
+multi-line
+comment
+*/
+
+```
+Comments are ignored, and will not be executed:
 ## Data Structures & Libraries
 test
 ## Supported Paradigms
