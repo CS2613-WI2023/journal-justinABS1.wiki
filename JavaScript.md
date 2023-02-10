@@ -157,7 +157,6 @@ Comments are ignored, and will not be executed:
 ## Data Structures & Libraries
 ### Structures:
 #### **Arrays**
-sfsdfsfs
 An array is a data structure that allows a variable to hold more than 1 value, arrays in JavaScript can hold a mixture of different types of variables (integers, strings, etc)
 
 We can access information within the array through its indices. An indice is simply the position of a cell that is found within the array.
@@ -179,12 +178,72 @@ arr.push("Ford") // Adding "Ford" to the end of the array
 var arrayLength = arr.length() // This method returns the amount of elements in the array, in this case it would return 3
 ```
 
+#### **Dictionary/Map**
+A dictionary/map holds a collection of key-value pairs. Each key is unique in a map. Each key "maps" to the value they are associated with. A real life example would be languages and their associated abbreviations where the key in this situation would be the non-abbreviated language and the value would be the abbreviation. Another example could be student names as keys and their student IDs as values. (French -> fr, English -> en, Japanese -> ja)
 
-Hash table/map
-linked list
-trees
-queues
-libraries:
+<a href="https://ibb.co/0ntLfQF"><img src="https://i.ibb.co/zmJgSN7/map.png" alt="map" border="0"></a>
+
+Every Map/Dictionary structure has methods to set/delete keys/values as well as methods to obtain values given keys
+```js
+const map = new Map() // initialize the map with the name "map"
+// first parameter in .set() is the key and the second parameter is the value
+map.set(1,0); 
+map.set("He","Boy")
+map.set("She","Girl")
+map.get(1) // returns 0
+map.delete("He") // will remove the key "He" along with its associated value
+```
+
+### Queues
+
+A queue follows the idea of FIFO (First In First Out). A queue is a data structure that the programmer will make himself, we cannot call a method `var queue = new Queue()// NOT POSSIBLE` to create a queue for us, we will have to call the push() and shift() methods to simulate a queue
+Queues require two methods: 
+* Enqueue(), This method will add a variable to the back of the queue. We will be using the push() method to do this
+* Dequeue(), This method will remove a variable from the front of the queue. We will be using the shift() method to do this
+
+![Example of queue](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20221213111946/fifo-property-in-Queue.png)
+
+```js
+var queue = [];
+queue.push(1);         // [1] is the current queue
+queue.push(2);         // queue is now [2, 1]
+console.log(queue)     // [1,2]
+queue.shift();         // [2]
+console.log(queue)     // [2]
+
+```
+### **Trees**
+***
+Trees are hierarchial data structures. Meaning that, all the nodes of a tree start from the initial "root" node. This is the very first node that is added to our tree structure. As we add nodes to our tree structure, the tree will grow downwards. Each node in the tree has the capability to hold a value(s). 
+
+![Tree example](https://media.geeksforgeeks.org/wp-content/uploads/20221124153129/Treedatastructure.png)
+    
+    
+Basic code for a node in a tree:
+
+```js
+class TreeNode {
+    constructor(val) {
+        this.val = val; // value stored in the node
+        this.subNodes = []; // array of sub nodes
+        this.parent = null; 
+    }
+}
+```
+### Stacks
+
+A stack follows the LIFO approach (Last In First Out). Similar to queues we will be using the push() and pop() methods. The push() method will be used to add elements to the stack and the pop() method will be used to remove elements from the stack
+![Example of a Stack](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20221219100314/stack.drawio2.png)
+```js
+var stack = [];
+stack.push(1);       // stack is now [1]
+stack.push(2);       // stack is now [1, 2]
+console.log(stack);
+stack.pop(); // stack is now [2]
+console.log(stack);
+```
+
+
 
 ## Supported Paradigms
 test
@@ -203,6 +262,8 @@ https://developer.mozilla.org/en-US/docs/Glossary/Primitive
 https://developer.mozilla.org/en-US/docs/Glossary/Null
 
 https://www.geeksforgeeks.org/array-data-structure/
+
+***
 
 
 
