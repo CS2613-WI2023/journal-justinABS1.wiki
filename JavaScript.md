@@ -155,7 +155,14 @@ comment
 ```
 Comments are ignored, and will not be executed:
 ## Data Structures & Libraries
-test
+structures:
+Arrays
+Hash table/map
+linked list
+trees
+queues
+libraries:
+
 ## Supported Paradigms
 test
 ## Under the Hood
