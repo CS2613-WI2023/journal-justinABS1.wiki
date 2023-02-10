@@ -1,8 +1,8 @@
-# Syntax & Semantics
+##  Syntax & Semantics
 test
-# Data Structures & Libraries
+## Data Structures & Libraries
 test
-# Supported Paradigms
+## Supported Paradigms
 test
-# Under the Hood
+## Under the Hood
 test
