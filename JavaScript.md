@@ -8,6 +8,9 @@ In JavaScript there are multiple ways to declare a variable based on what you ne
 * `let a;`
 * `a;`
 
+**Note:**
+We can see in the above example, that we do not need to specify the type of variable. This is because JavaScript is a weakly typed language.
+
 Now as we can see there are multiple ways to declare variables in JavaScript, how can we tell when to use `const/var/let?`
 
 1. const
@@ -76,8 +79,9 @@ Unlike var, let can be updated but cannot be re-declared
     let greeting = "say Hi";
     let greeting = "say Hello instead"; // error: Identifier 'greeting' has already been declared
 ```
+More Examples on JavaScript syntax can be found [here](https://www.w3schools.com/js/js_syntax.asp).
 ### Primitive Data Types
-JavaScript offers seven primitive data types
+JavaScript offers seven primitive data types:
 * **string** 
 
     A string in JS is simply a sequence of characters.
@@ -118,24 +122,18 @@ JavaScript offers seven primitive data types
     ```js
     let variable; // declared but not defined -> will hold value of 'undefined'
     ```
-* symbol
+* **symbol**
+
+    The sole purpose of symbols in JavaScript is to act as a unique identifier of object properties. 
+    ```js
+    const symbol1 = Symbol("Text")
+    const symbol2 = Symbol("Text")
+    symbol1 === symbol2 // false
 * **null**
 
-    A null value is a reference that points to a nonexistant/invalid object.
+    A null value is a reference that points to a non-existent/invalid object.
     
     >In JavaScript, null is marked as one of the primitive values, because its behavior is seemingly primitive. However, when using the typeof operator, it returns "object".
-other stuff to talk about in syntax -> primitive data types
-
-
-
-
-
-
-
-**Note:**
-We can see in the above example, that we do not need to specify the type of variable. This is because JavaScript(JS) is a weakly typed language.
-
-
 
 ## Data Structures & Libraries
 test
@@ -154,3 +152,5 @@ https://en.wikibooks.org/wiki/JavaScript/Automatic_semicolon_insertion
 https://developer.mozilla.org/en-US/docs/Glossary/Primitive
 
 https://developer.mozilla.org/en-US/docs/Glossary/Null
+
+
