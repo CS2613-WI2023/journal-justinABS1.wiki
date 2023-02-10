@@ -155,15 +155,15 @@ comment
 ```
 Comments are ignored, and will not be executed:
 ## Data Structures & Libraries
-structures:
-### **Arrays**
-
+### Structures:
+#### **Arrays**
+sfsdfsfs
 An array is a data structure that allows a variable to hold more than 1 value, arrays in JavaScript can hold a mixture of different types of variables (integers, strings, etc)
 
 We can access information within the array through its indices. An indice is simply the position of a cell that is found within the array.
 
 
-![Example of an Array](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.geeksforgeeks.org%2Farray-data-structure%2F&psig=AOvVaw3Hfxxm0tA5IG2YXzWJ_bgw&ust=1676146915320000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCLiL0P3ji_0CFQAAAAAdAAAAABAE)
+![Example of an Array](https://media.geeksforgeeks.org/wp-content/uploads/20220721080308/array.png)
 ```js
 // defining an array
 var arr = []; // array is currently empty
@@ -201,5 +201,9 @@ https://en.wikibooks.org/wiki/JavaScript/Automatic_semicolon_insertion
 https://developer.mozilla.org/en-US/docs/Glossary/Primitive
 
 https://developer.mozilla.org/en-US/docs/Glossary/Null
+
+https://www.geeksforgeeks.org/array-data-structure/
+
+
 
 
