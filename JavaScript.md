@@ -243,7 +243,16 @@ stack.pop(); // stack is now [2]
 console.log(stack);
 ```
 
-
+### Libraries
+JavaScript has lots of useful libraries, here is a list of some popular libraries:
+* jQuery library.
+* React library.
+* D3.js library.
+* Underscore library.
+* Lodash library.
+* Algolia Places library.
+* Anime.js library.
+* Animate On Scroll library.
 
 ## Supported Paradigms
 test
