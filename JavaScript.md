@@ -194,7 +194,7 @@ map.get(1) // returns 0
 map.delete("He") // will remove the key "He" along with its associated value
 ```
 
-### Queues
+#### Queues
 
 A queue follows the idea of FIFO (First In First Out). A queue is a data structure that the programmer will make himself, we cannot call a method `var queue = new Queue()// NOT POSSIBLE` to create a queue for us, we will have to call the push() and shift() methods to simulate a queue
 Queues require two methods: 
@@ -212,7 +212,7 @@ queue.shift();         // [2]
 console.log(queue)     // [2]
 
 ```
-### **Trees**
+#### **Trees**
 ***
 Trees are hierarchial data structures. Meaning that, all the nodes of a tree start from the initial "root" node. This is the very first node that is added to our tree structure. As we add nodes to our tree structure, the tree will grow downwards. Each node in the tree has the capability to hold a value(s). 
 
@@ -230,7 +230,7 @@ class TreeNode {
     }
 }
 ```
-### Stacks
+#### Stacks
 
 A stack follows the LIFO approach (Last In First Out). Similar to queues we will be using the push() and pop() methods. The push() method will be used to add elements to the stack and the pop() method will be used to remove elements from the stack
 ![Example of a Stack](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20221219100314/stack.drawio2.png)
