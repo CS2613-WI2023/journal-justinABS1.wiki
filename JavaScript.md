@@ -244,6 +244,10 @@ console.log(stack);
 ```
 
 ### Libraries
+
+Add more information about specific libraries (their uses, etc) add information about creating functions to syntax and semantics
+talk about pros and cons of the language
+
 JavaScript has lots of useful libraries, here is a list of some popular libraries:
 * jQuery library.
 * React library.
@@ -255,11 +259,43 @@ JavaScript has lots of useful libraries, here is a list of some popular librarie
 * Animate On Scroll library.
 
 ## Supported Paradigms
- async programming
- oop
-functional programming
+
+### Object-Oriented Programming [1]
+JavaScript supports object-oriented programming. This means programs can be written as collections of classes and objects. 
+```js
+function Dog(name,age) {
+    this.name = name;
+    this.age = age;
+}
+let dog1 = new Dog("Henry",1);
+console.log(dog1.name); // Henry
+console.log(dog1.age); // 1
+
+```
+### Functional Programming [1]
+> In computer science, functional programming is a programming paradigm where programs are constructed by applying and composing functions. It is a declarative programming paradigm in which function definitions are trees of expressions that map values to other values, rather than a sequence of imperative statements which update the running state of the program. (Wikipedia)
+
+References: Functional Programming [1] (https://en.wikipedia.org/wiki/Functional_programming)
+
+
+
+### Asynchronous Programming
+
+### 
 ## Under the Hood
 talk about use of semi-colons
+
+
+## TO DO
+
+Add more information about specific libraries (their uses, etc) 
+
+add information about creating functions to syntax and semantics
+
+talk about pros and cons of the language
+
+reference correctly
+
 ## References 
 
 https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference/
@@ -274,6 +310,7 @@ https://developer.mozilla.org/en-US/docs/Glossary/Null
 
 https://www.geeksforgeeks.org/array-data-structure/
 
+https://en.wikipedia.org/wiki/Functional_programming
 ***
 
 
