@@ -279,6 +279,31 @@ console.log(dog1.age); // 1
 ### Asynchronous Programming [3]
 
 > Asynchronous programming is a technique that enables your program to start a potentially long-running task and still be able to be responsive to other events while that task runs, rather than having to wait until that task has finished. Once that task has finished, your program is presented with the result 
+Example of Synchronous Programming
+```js
+const name = 'Justin';
+const greeting = ("Hello, my name is"+ name);
+console.log(greeting);
+// "Hello, my name is Justin"
+
+```
+JavaScript will execute the program line-by-line. This means if the program runs into an operation that might take some time, the whole program will be "blocked" until the operation is finished. This is where we would introduce asynchronous programming to fix this problem.
+
+Asynchronous programming will be able to continue running the program while the potentially long operation is running at the same time this means the program will no longer block on the operation that takes time to complete
+
+Example of Asynchronous Programming
+```js
+setTimeout(() => {
+    console.log("Delayed for 1 second.");
+  }, "1000")
+console.log("Hello my name is Justin");
+/*
+Output:
+Hello my name is Justin
+Delayed for 1 second.
+*/
+```
+Normally we would expect for the "Delayed for 1 second." to print first. Because setTimeout() is an asynchronous function, the program is not paused and can continue execution, this is why "Hello my name is Justin" is printed first even though it is the second console.log statement
 
 
 
@@ -308,7 +333,7 @@ class Model extends Car {
 }
 
 ```
-Example of JavaScript Polymorphism
+Example of JavaScript Polymorphism (Taken from W3Schools)
 ```js
  class firstClass {
         add() {
