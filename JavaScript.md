@@ -260,7 +260,7 @@ JavaScript has lots of useful libraries, here is a list of some popular librarie
 
 ## Supported Paradigms
 
-### Object-Oriented Programming
+### Object-Oriented Programming [1]
 JavaScript supports object-oriented programming. This means programs can be written as collections of classes and objects. 
 ```js
 function Dog(name,age) {
@@ -272,18 +272,17 @@ console.log(dog1.name); // Henry
 console.log(dog1.age); // 1
 
 ```
-### Functional Programming [1]
+### Functional Programming [2]
 > In computer science, functional programming is a programming paradigm where programs are constructed by applying and composing functions. It is a declarative programming paradigm in which function definitions are trees of expressions that map values to other values, rather than a sequence of imperative statements which update the running state of the program. (Wikipedia)
 
-References: [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming)[1] , 
+
+### Asynchronous Programming [3]
+
+> Asynchronous programming is a technique that enables your program to start a potentially long-running task and still be able to be responsive to other events while that task runs, rather than having to wait until that task has finished. Once that task has finished, your program is presented with the result 
 
 
 
-### Asynchronous Programming [2]
-
-
-
-### Polymorphism/Inheritance [3]
+### Polymorphism/Inheritance [4]
 JavaScript supports both polymorphism and inheritance **but** JavaScript does not support multiple inheritance
 
 Example of Inheritance (Taken from W3Schools)
@@ -328,7 +327,7 @@ Example of JavaScript Polymorphism
     }
 ```
 
-References: [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming)[1] , [Inheritance](https://www.w3schools.com/js/js_class_inheritance.asp)[3]
+References: [OOP]( https://www.freecodecamp.org/news/how-javascript-implements-oop/)[1]  , [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming)[2] ,  [Asynchronous Programming](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)[3], [Inheritance](https://www.w3schools.com/js/js_class_inheritance.asp)[4] , [Polymorphism](https://www.geeksforgeeks.org/polymorphism-in-javascript/)[4]
 
 ## Under the Hood
 talk about use of semi-colons
@@ -361,6 +360,12 @@ https://www.geeksforgeeks.org/array-data-structure/
 https://en.wikipedia.org/wiki/Functional_programming
 
 https://www.w3schools.com/js/js_class_inheritance.asp
+
+https://www.freecodecamp.org/news/how-javascript-implements-oop/
+
+https://www.geeksforgeeks.org/polymorphism-in-javascript/
+
+https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing
 ***
 
 
