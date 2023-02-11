@@ -260,7 +260,7 @@ JavaScript has lots of useful libraries, here is a list of some popular librarie
 
 ## Supported Paradigms
 
-### Object-Oriented Programming [1]
+### Object-Oriented Programming
 JavaScript supports object-oriented programming. This means programs can be written as collections of classes and objects. 
 ```js
 function Dog(name,age) {
@@ -275,13 +275,61 @@ console.log(dog1.age); // 1
 ### Functional Programming [1]
 > In computer science, functional programming is a programming paradigm where programs are constructed by applying and composing functions. It is a declarative programming paradigm in which function definitions are trees of expressions that map values to other values, rather than a sequence of imperative statements which update the running state of the program. (Wikipedia)
 
-References: Functional Programming [1] (https://en.wikipedia.org/wiki/Functional_programming)
+References: [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming)[1] , 
 
 
 
-### Asynchronous Programming
+### Asynchronous Programming [2]
 
-### 
+
+
+### Polymorphism/Inheritance [3]
+JavaScript supports both polymorphism and inheritance **but** JavaScript does not support multiple inheritance
+
+Example of Inheritance (Taken from W3Schools)
+
+```js
+class Car {
+  constructor(brand) {
+    this.carname = brand;
+  }
+  present() {
+    return 'I have a ' + this.carname;
+  }
+}
+
+class Model extends Car {
+  constructor(brand, mod) {
+    super(brand);
+    this.model = mod;
+  }
+  show() {
+    return this.present() + ', it is a ' + this.model;
+  }
+}
+
+```
+Example of JavaScript Polymorphism
+```js
+ class firstClass {
+        add() {
+            console.log("First Method")
+        }
+    }
+    class secondClass extends firstClass {
+        add() {
+            console.log(30 + 40);
+        }
+    }
+    class thirdClass extends secondClass {
+        add() {
+            console.log("Last Method")
+        }
+    }
+```
+
+References: [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming)[1] , [Inheritance](https://www.w3schools.com/js/js_class_inheritance.asp)[3]
+
 ## Under the Hood
 talk about use of semi-colons
 
@@ -311,6 +359,8 @@ https://developer.mozilla.org/en-US/docs/Glossary/Null
 https://www.geeksforgeeks.org/array-data-structure/
 
 https://en.wikipedia.org/wiki/Functional_programming
+
+https://www.w3schools.com/js/js_class_inheritance.asp
 ***
 
 
