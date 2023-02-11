@@ -283,8 +283,10 @@ Example of Synchronous Programming
 ```js
 const name = 'Justin';
 const greeting = ("Hello, my name is"+ name);
+console.log("This will be the second statement")
 console.log(greeting);
 // "Hello, my name is Justin"
+// "This will be the second statement"
 
 ```
 JavaScript will execute the program line-by-line. This means if the program runs into an operation that might take some time, the whole program will be "blocked" until the operation is finished. This is where we would introduce asynchronous programming to fix this problem.
@@ -303,7 +305,7 @@ Hello my name is Justin
 Delayed for 1 second.
 */
 ```
-Normally we would expect for the "Delayed for 1 second." to print first. Because setTimeout() is an asynchronous function, the program is not paused and can continue execution, this is why "Hello my name is Justin" is printed first even though it is the second console.log statement
+Normally we would expect for the "Delayed for 1 second." to print first. Because setTimeout() is an asynchronous function, the program is not paused and can continue execution, this is why "Hello my name is Justin" is printed first even though it is the second console.log() statement
 
 
 
