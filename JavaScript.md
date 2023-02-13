@@ -359,6 +359,7 @@ References: [OOP]( https://www.freecodecamp.org/news/how-javascript-implements-o
 ## Under the Hood
 talk about use of semi-colons
 
+engines
 
 ## TO DO
 
@@ -368,7 +369,10 @@ add information about creating functions to syntax and semantics
 
 talk about pros and cons of the language
 
+pros/cons + comparing stuff
 reference correctly
+
+checking for grammar mistakes
 
 ## References 
 
