@@ -368,7 +368,9 @@ There exists multiple JavaScript engines, typically most browsers will have thei
 * Firefox -> SpiderMonkey
 * Safari -> Nitro
 
-
+Let's take a look at how a typical JavaScript engine works:
+1. Firstly, the code will be parsed by a parser. A parser reads our code line-by-line and checks for syntax errors. If the parser detects a syntax error it will throw an error and stop execution.
+2. Once the parser has parsed the code and found no syntax errors an Abstract Syntax Tree (AST) will be created, the AST is then translated into machine code. This code no longer looks like the familiar JavaScript code that we are used to but instead will look like a set of instructions, these instructions can now be executed by the computer.
 
 
 talk about use of semi-colons
