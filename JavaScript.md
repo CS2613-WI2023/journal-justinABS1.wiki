@@ -357,6 +357,20 @@ Example of JavaScript Polymorphism (Taken from W3Schools)
 References: [OOP]( https://www.freecodecamp.org/news/how-javascript-implements-oop/)[1]  , [Functional Programming](https://en.wikipedia.org/wiki/Functional_programming)[2] ,  [Asynchronous Programming](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)[3], [Inheritance](https://www.w3schools.com/js/js_class_inheritance.asp)[4] , [Polymorphism](https://www.geeksforgeeks.org/polymorphism-in-javascript/)[4]
 
 ## Under the Hood
+
+### Engines
+Computers cannot understand JavaScript code, to run and execute code we need a way to make this JavaScript code into machine language so that the computer can understand the code.
+To do this we use JavaScript engines. These engines will turn JavaScript code into computer readable machine code.
+
+There exists multiple JavaScript engines, typically most browsers will have their own JavaScript engine.
+* Chrome -> V8
+* Internet Explorer -> Chakra
+* Firefox -> SpiderMonkey
+* Safari -> Nitro
+
+
+
+
 talk about use of semi-colons
 
 engines
