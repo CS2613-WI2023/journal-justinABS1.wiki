@@ -153,7 +153,11 @@ comment
 */
 
 ```
-Comments are ignored, and will not be executed:
+
+### Functions
+
+finish later
+
 ## Data Structures & Libraries
 ### Structures:
 #### **Arrays**
