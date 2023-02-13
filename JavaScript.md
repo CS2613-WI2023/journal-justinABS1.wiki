@@ -376,8 +376,8 @@ Let's take a look at how a typical JavaScript engine works:
 
 It is important to note that engines are not only used in browsers. For example, the V8 browser for chrome is used in Node.js
 
-
-talk about use of semi-colons
+### Just In Time Compilation
+A very common way languages compile code is by using the ahead-of-time (AOT) compilation method. Code is transformed into machine code in the compilation stage, this is completed before the execution of the program (In Java we use `javac`). JavaScript uses a method called just-in-time (JIT) compilation. Instead of waiting for the code to be completely compiled before execution, a JavaScript engine will execute code as its compiling. 
 
 ## TO DO
 
@@ -415,6 +415,11 @@ https://www.freecodecamp.org/news/how-javascript-implements-oop/
 https://www.geeksforgeeks.org/polymorphism-in-javascript/
 
 https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing
+
+https://www.geeksforgeeks.org/introduction-to-javascript-engines/
+
+https://blog.bitsrc.io/the-jit-in-javascript-just-in-time-compiler-798b66e44143
+
 ***
 
 
