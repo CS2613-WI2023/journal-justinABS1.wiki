@@ -1,8 +1,8 @@
-What is JavaScript? JavaScript is a lightweight, weakly typed scripting/programming language. JavaScript enables programmers to implement complex functionality to webpages. JavaScript is mostly likely what is being used when a webpage is displaying updates, animated graphics, etc. (I.E most things that are not static on a webpage).
+What is JavaScript? JavaScript is a lightweight, weakly typed scripting/programming language. JavaScript enables programmers to implement complex functionality to web pages. JavaScript is most likely what is being used when a webpage is displaying updates, animated graphics, etc. (I.E most things that are not static on a webpage).
 
 ##  Syntax & Semantics
 ### Declaring Variables
-In JavaScript there are multiple ways to declare a variable based on what you need to do with said variable.
+In JavaScript, there are multiple ways to declare a variable based on what you need to do with the said variable.
 * `const a;`
 * `var a;`
 * `let a;`
@@ -27,7 +27,7 @@ const sayHello = "Bonjour mon ami"; //error: Identifier 'sayHello ' has already 
 ```
 2. var
 ***
-Variables that are declared by var are only available throughout the function what they were declared within. 
+Variables that are declared by var are only available throughout the function that they were declared within. 
 ```js
     var testVariable = "Hello friend";
     
@@ -79,7 +79,7 @@ Unlike var, let can be updated but cannot be re-declared
     let greeting = "say Hi";
     let greeting = "say Hello instead"; // error: Identifier 'greeting' has already been declared
 ```
-More Examples on JavaScript syntax can be found [here](https://www.w3schools.com/js/js_syntax.asp).
+More Examples of JavaScript syntax can be found [here](https://www.w3schools.com/js/js_syntax.asp).
 ### Primitive Data Types
 JavaScript offers seven primitive data types:
 * **string** 
@@ -133,7 +133,7 @@ JavaScript offers seven primitive data types:
 
     A null value is a reference that points to a non-existent/invalid object.
     
-    >In JavaScript, null is marked as one of the primitive values, because its behavior is seemingly primitive. However, when using the typeof operator, it returns "object".
+    >In JavaScript, null is marked as one of the primitive values because its behavior is seemingly primitive. However, when using the typeof operator, it returns "object".
 
 ### Commenting
 Commenting in JavaScript is done by using "//". Any code after the double slashes will not execute. Blocks of code can be commented as /* */ and anything within the block will not be executed
@@ -155,7 +155,7 @@ comment
 ```
 
 ### Functions
-Just like in Java and Python we can create functions in JavaScript. Here is a very basic example of a function:
+Just like in Java and Python, we can create functions in JavaScript. Here is a very basic example of a function:
 ```js
 function sum(num1,num2){
     return num1 + num2;
@@ -166,7 +166,7 @@ console.log(sum(1,2)) // returns and prints the value 3
 #### **Arrays**
 An array is a data structure that allows a variable to hold more than 1 value, arrays in JavaScript can hold a mixture of different types of variables (integers, strings, etc)
 
-We can access information within the array through its indices. An indice is simply the position of a cell that is found within the array.
+We can access information within the array through its indices. An index is simply the position of a cell that is found within the array.
 
 
 ![Example of an Array](https://media.geeksforgeeks.org/wp-content/uploads/20220721080308/array.png)
@@ -178,15 +178,15 @@ var car2 = "Honda";
 arr[0] = car1 // setting the first indice of the array to the value of the variable in "car1"
 
 ```
-We can add elements to array by using the push() method
+We can add elements to the array by using the push() method
 ```js
 var arr = ["Toyota","Honda"] // Initializing the array with 2 elements
 arr.push("Ford") // Adding "Ford" to the end of the array
-var arrayLength = arr.length() // This method returns the amount of elements in the array, in this case it would return 3
+var arrayLength = arr.length() // This method returns the number of elements in the array, in this case, it would return 3
 ```
 
 #### **Dictionary/Map**
-A dictionary/map holds a collection of key-value pairs. Each key is unique in a map. Each key "maps" to the value they are associated with. A real life example would be languages and their associated abbreviations where the key in this situation would be the non-abbreviated language and the value would be the abbreviation. Another example could be student names as keys and their student IDs as values. (French -> fr, English -> en, Japanese -> ja)
+A dictionary/map holds a collection of key-value pairs. Each key is unique in a map. Each key "maps" to the value they are associated with. A real-life example would be languages and their associated abbreviations where the key in this situation would be the non-abbreviated language and the value would be the abbreviation. Another example could be student names as keys and their student IDs as values. (French -> fr, English -> en, Japanese -> ja)
 
 <a href="https://ibb.co/0ntLfQF"><img src="https://i.ibb.co/zmJgSN7/map.png" alt="map" border="0"></a>
 
@@ -221,7 +221,7 @@ console.log(queue)     // [2]
 ```
 #### **Trees**
 ***
-Trees are hierarchial data structures. Meaning that, all the nodes of a tree start from the initial "root" node. This is the very first node that is added to our tree structure. As we add nodes to our tree structure, the tree will grow downwards. Each node in the tree has the capability to hold a value(s). 
+Trees are hierarchical data structures. Meaning that, all the nodes of a tree start from the initial "root" node. This is the very first node that is added to our tree structure. As we add nodes to our tree structure, the tree will grow downwards. Each node in the tree can hold a value(s). 
 
 ![Tree example](https://media.geeksforgeeks.org/wp-content/uploads/20221124153129/Treedatastructure.png)
     
@@ -253,7 +253,7 @@ console.log(stack);
 ### Libraries
 
 Add more information about specific libraries (their uses, etc) add information about creating functions to syntax and semantics
-talk about pros and cons of the language
+talk about the pros and cons of the language
 
 JavaScript has lots of useful libraries, here is a list of some popular libraries:
 * jQuery library.
@@ -312,7 +312,7 @@ Hello my name is Justin
 Delayed for 1 second.
 */
 ```
-Normally we would expect for the "Delayed for 1 second." to print first. Because setTimeout() is an asynchronous function, the program is not paused and can continue execution, this is why "Hello my name is Justin" is printed first even though it is the second console.log() statement
+Normally we would expect the "Delayed for 1 second." to print first. Because setTimeout() is an asynchronous function, the program is not paused and can continue execution, this is why "Hello my name is Justin" is printed first even though it is the second console.log() statement
 
 
 
@@ -367,9 +367,9 @@ References: [OOP]( https://www.freecodecamp.org/news/how-javascript-implements-o
 
 ### Engines
 Computers cannot understand JavaScript code, to run and execute code we need a way to make this JavaScript code into machine language so that the computer can understand the code.
-To do this we use JavaScript engines. These engines will turn JavaScript code into computer readable machine code.
+To do this we use JavaScript engines. These engines will turn JavaScript code into computer-readable machine code.
 
-There exists multiple JavaScript engines, typically most browsers will have their own JavaScript engine.
+There exist multiple JavaScript engines, typically most browsers will have their own JavaScript engine.
 * Chrome -> V8
 * Internet Explorer -> Chakra
 * Firefox -> SpiderMonkey
@@ -383,12 +383,12 @@ Let's take a look at how a typical JavaScript engine works:
 
 It is important to note that engines are not only used in browsers. For example, the V8 browser for chrome is used in Node.js
 
-### Just In Time Compilation
-A very common way languages compile code is by using the ahead-of-time (AOT) compilation method. Code is transformed into machine code in the compilation stage, this is completed before the execution of the program (In Java we use `javac`). JavaScript uses a method called just-in-time (JIT) compilation. Instead of waiting for the code to be completely compiled before execution, a JavaScript engine will execute code as its compiling. 
+### Just-In-Time Compilation
+A very common way languages compile code is by using the ahead-of-time (AOT) compilation method. Code is transformed into machine code in the compilation stage, this is completed before the execution of the program (In Java we use `javac`). JavaScript uses a method called just-in-time (JIT) compilation. Instead of waiting for the code to be completely compiled before execution, a JavaScript engine will execute the code as its compiling. 
 
 ## Overall thoughts
 
-Overall, I would say I enjoyed learning/coding in JavaScript. Because JavaScript has similar syntax to Java making it  rather easy to pick up and start programming in. I mainly ran into issues with learning how to incorporate asynchronous programming as I found it hard to understand.
+Overall, I would say I enjoyed learning/coding in JavaScript. Because JavaScript has a similar syntax to Java making it rather easy to pick up and start programming in. I mainly ran into issues with learning how to incorporate asynchronous programming as I found it hard to understand.
 
 ### Pros/Cons
 
@@ -396,12 +396,12 @@ Overall, I would say I enjoyed learning/coding in JavaScript. Because JavaScript
 
 * JavaScript syntax is somewhat similar to python making it easy to read/write code.
 * The language is very popular; this means there is lots of support online and a ton of tools for helping new JavaScript programmers.
-* The Language is very versatile, JavaScript can be used for back-end developement with NodeJS or it can be used for front-end using front-end libraries like ReactJS, AngularJS, etc 
+* The Language is very versatile, JavaScript can be used for back-end development with NodeJS or it can be used for front-end using front-end libraries like ReactJS, AngularJS, etc 
 
 **Cons:**
 
 * JavaScript does not support multiple inheritance.
-* Because JavaScript is run mainly from the users browser, malicious JavaScript code could have been put on a website and can cause security risks.
+* Because JavaScript is run mainly from the user's browser, malicious JavaScript code could have been put on a website and can cause security risks.
 
 
 ## References 
