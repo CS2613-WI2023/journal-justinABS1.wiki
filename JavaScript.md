@@ -155,8 +155,9 @@ comment
 ```
 
 ### Functions
+Just like in Java and Python we can create functions in JavaScript. Here is a very basic example of a function:
+```js
 
-finish later
 
 ## Data Structures & Libraries
 ### Structures:
@@ -383,16 +384,11 @@ It is important to note that engines are not only used in browsers. For example,
 ### Just In Time Compilation
 A very common way languages compile code is by using the ahead-of-time (AOT) compilation method. Code is transformed into machine code in the compilation stage, this is completed before the execution of the program (In Java we use `javac`). JavaScript uses a method called just-in-time (JIT) compilation. Instead of waiting for the code to be completely compiled before execution, a JavaScript engine will execute code as its compiling. 
 
-## TO DO
-
-Add more information about specific libraries (their uses, etc) 
+## Pros and Cons
 
 add information about creating functions to syntax and semantics
 
 talk about pros and cons of the language
-
-pros/cons + comparing stuff
-reference correctly
 
 checking for grammar mistakes
 
