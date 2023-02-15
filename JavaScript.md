@@ -157,10 +157,12 @@ comment
 ### Functions
 Just like in Java and Python we can create functions in JavaScript. Here is a very basic example of a function:
 ```js
-
-
+function sum(num1,num2){
+    return num1 + num2;
+}
+console.log(sum(1,2)) // returns and prints the value 3
+```
 ## Data Structures & Libraries
-### Structures:
 #### **Arrays**
 An array is a data structure that allows a variable to hold more than 1 value, arrays in JavaScript can hold a mixture of different types of variables (integers, strings, etc)
 
@@ -384,13 +386,23 @@ It is important to note that engines are not only used in browsers. For example,
 ### Just In Time Compilation
 A very common way languages compile code is by using the ahead-of-time (AOT) compilation method. Code is transformed into machine code in the compilation stage, this is completed before the execution of the program (In Java we use `javac`). JavaScript uses a method called just-in-time (JIT) compilation. Instead of waiting for the code to be completely compiled before execution, a JavaScript engine will execute code as its compiling. 
 
-## Pros and Cons
+## Overall thoughts
 
-add information about creating functions to syntax and semantics
+Overall, I would say I enjoyed learning/coding in JavaScript. Because JavaScript has similar syntax to Java making it  rather easy to pick up and start programming in. I mainly ran into issues with learning how to incorporate asynchronous programming as I found it hard to understand.
 
-talk about pros and cons of the language
+### Pros/Cons
 
-checking for grammar mistakes
+**Pros:**
+
+* JavaScript syntax is somewhat similar to python making it easy to read/write code.
+* The language is very popular; this means there is lots of support online and a ton of tools for helping new JavaScript programmers.
+* The Language is very versatile, JavaScript can be used for back-end developement with NodeJS or it can be used for front-end using front-end libraries like ReactJS, AngularJS, etc 
+
+**Cons:**
+
+* JavaScript does not support multiple inheritance.
+* Because JavaScript is run mainly from the users browser, malicious JavaScript code could have been put on a website and can cause security risks.
+
 
 ## References 
 
