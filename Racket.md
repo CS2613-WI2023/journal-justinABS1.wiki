@@ -2,14 +2,15 @@
  ## Defining variables
  In racket we can define variables as follows:
  ```
-(define a 10) ; 
-(define greetings "Hello!") ; 
+(define a 10) 
+(define greetings "Hello!")
  ```
  As we can see, we dont need to specify data types to variables when declaring them.
  ## Defining functions
  We can define a function in racket as follows:
  ```
-
+ (define (function-name parameter1 parameter2)
+ function block)
  ```
  ## Commenting
  In racket we use ; to create single line comments and we use #|/|# for multi line commenting
@@ -22,12 +23,82 @@ This is a
 multi-line comment
 |#
 ```
- ## Looping
+ ## Looping/Iteration
+ Looping in racket is mainly done in the form of recursion, below is a basic example how looping through a list would be done in racket using recursion
+ ```
+#lang racket
+(define (loop-list lst)
+  (cond
+    ((null? lst) '()) ; base case: empty list
+    (else
+      (display (car lst)) ; print the first element
+      (loop-list (cdr lst))))) ; recurse on the rest of the list
+ ```
  ## Lambda expressions
- ## Doing math
-
-
-
+ In racket, a lambda expression is way to define an anonymous function, an anonymous function is a function without a name. The syntax to create a lambda function is as follows:
+ ```
+(lambda (parameter1 parameter2 ...) body)
+ ```
+ And here is a basic example of a lambda function that will sum two given arguments:
+ ```
+(define add (lambda (x y) (+ x y)))
+```
+ ## Arithmetic
+In racket we do math slightly differently compared to how it is done in other programming languages essentially, we call the math operators as functions and our parameters would be what we are computing on
+```
+(+ 2 2); 2+2 = 4
+(/ 2 2); 2/2 = 1
+(- 2 2); 2-2 = 0 
+(* 2 2); 2*2 = 4
+```
 # Data Structures
+Racket being a high-level programming language has several built-in data structures we can utilize. I am not very familiar with using most of these data structures in racket as the assignments have not required their use. I will mainly talk about the use of lists.
+* Lists: Lists are one of the fundamental data structures in Racket, and are used to represent sequences of data. A list is a collection of elements, which can be of any type, separated by whitespace and enclosed in parentheses. Lists can be easily manipulated using various built-in functions such as car, cdr, cons, append, reverse, etc.
+* Vectors
+* Hash Tables
+* Sets
+* Stacks/Queues
+* Trees
+
+
+Below are functions that can be used on lists:
+```
+> (length (list "hop" "skip" "jump"))        ; count the elements
+
+3
+> (list-ref (list "hop" "skip" "jump") 0)    ; extract by position
+
+"hop"
+> (list-ref (list "hop" "skip" "jump") 1)
+
+"skip"
+> (append (list "hop" "skip") (list "jump")) ; combine lists
+
+'("hop" "skip" "jump")
+> (reverse (list "hop" "skip" "jump"))       ; reverse order
+
+'("jump" "skip" "hop")
+> (member "fall" (list "hop" "skip" "jump")) ; check for an element
+
+#f
+```
 # Supported Paradigms
+Racket is a multi-paradigm programming langauge, below are listed supported paradigms in racket.
+
+* Functional programming: Racket is a functional programming langauge, this programming paradigm uses the idea of "pure" functions, these functions do not have any side effects and will always return the same output for the given input. Functions are treated as first-class objects.
+
+* Object-oriented programming (OOP): Racket also has support for OOP. You can create classes, have inheritance and polymorphism.
+
+* Imperative programming: Racket supports imperative programming with mutable state, loops, and conditional statements.
+
+* Language Oriented Programming: Racket has a powerful macro system that enables the creation of domain-specific languages and the extension of the language itself.
+
+* Language Oriented Programming (LOP): Racket supports LOP, this means that within the racket ennvironement we can create a new programming language. These smaller created languages are usually domain-specific for solving specificed problems.
+
 # Under the hood
+
+
+# References
+https://docs.racket-lang.org/guide/Lists__Iteration__and_Recursion.html
+https://en.wikipedia.org/wiki/Imperative_programming
+https://en.wikipedia.org/wiki/Language-oriented_programming
