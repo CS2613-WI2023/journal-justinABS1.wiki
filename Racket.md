@@ -53,14 +53,8 @@ In racket we do math slightly differently compared to how it is done in other pr
 ```
 # Data Structures
 Racket being a high-level programming language has several built-in data structures we can utilize. I am not very familiar with using most of these data structures in racket as the assignments have not required their use. I will mainly talk about the use of lists.
-* Lists: Lists are one of the fundamental data structures in Racket, and are used to represent sequences of data. A list is a collection of elements, which can be of any type, separated by whitespace and enclosed in parentheses. Lists can be easily manipulated using various built-in functions such as car, cdr, cons, append, reverse, etc.
-* Vectors
-* Hash Tables
-* Sets
-* Stacks/Queues
-* Trees
-
-
+## Lists
+Lists are one of the fundamental data structures in Racket, and are used to represent sequences of data. A list is a collection of elements, which can be of any type, separated by whitespace and enclosed in parentheses. Lists can be easily manipulated using various built-in functions such as car, cdr, cons, append, reverse, etc.
 Below are functions that can be used on lists:
 ```
 > (length (list "hop" "skip" "jump"))        ; count the elements
@@ -82,6 +76,15 @@ Below are functions that can be used on lists:
 
 #f
 ```
+
+## Vectors
+## Hash Tables
+## Sets
+## Stacks/Queues
+## Trees
+
+
+
 # Supported Paradigms
 Racket is a multi-paradigm programming langauge, below are listed supported paradigms in racket.
 
