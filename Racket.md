@@ -110,5 +110,7 @@ Racket is a dialect of the language lisp which is a descendant of the Scheme.
 
 # References
 https://docs.racket-lang.org/guide/Lists__Iteration__and_Recursion.html
+
 https://en.wikipedia.org/wiki/Imperative_programming
+
 https://en.wikipedia.org/wiki/Language-oriented_programming
