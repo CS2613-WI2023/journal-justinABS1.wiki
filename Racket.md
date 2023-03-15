@@ -5,7 +5,7 @@
 (define a 10) 
 (define greetings "Hello!")
  ```
- As we can see, we dont need to specify data types to variables when declaring them.
+ As we can see, we don't need to specify data types to variables when declaring them.
  ## Defining functions
  We can define a function in racket as follows:
  ```
@@ -54,7 +54,7 @@ In racket we do math slightly differently compared to how it is done in other pr
 # Data Structures
 Racket being a high-level programming language has several built-in data structures we can utilize. I am not very familiar with using most of these data structures in racket as the assignments have not required their use. I will mainly talk about the use of lists.
 ## Lists
-Lists are one of the fundamental data structures in Racket, and are used to represent sequences of data. A list is a collection of elements, which can be of any type, separated by whitespace and enclosed in parentheses. Lists can be easily manipulated using various built-in functions such as car, cdr, cons, append, reverse, etc.
+Lists are one of the fundamental data structures in Racket, and are used to represent sequences of data. A list is a collection of elements, which can be of any type, separated by white space and enclosed in parentheses. Lists can be easily manipulated using various built-in functions such as car, cdr, cons, append, reverse, etc.
 Below are functions that can be used on lists:
 ```
 > (length (list "hop" "skip" "jump"))        ; count the elements
@@ -93,9 +93,9 @@ Trees are hierarchical data structures. Meaning that, all the nodes of a tree st
 
 
 # Supported Paradigms
-Racket is a multi-paradigm programming langauge, below are listed supported paradigms in racket.
+Racket is a multi-paradigm programming language, below are listed supported paradigms in racket.
 
-* Functional programming: Racket is a functional programming langauge, this programming paradigm uses the idea of "pure" functions, these functions do not have any side effects and will always return the same output for the given input. Functions are treated as first-class objects.
+* Functional programming: Racket is a functional programming language, this programming paradigm uses the idea of "pure" functions, these functions do not have any side effects and will always return the same output for the given input. Functions are treated as first-class objects.
 
 * Object-oriented programming (OOP): Racket also has support for OOP. You can create classes, have inheritance and polymorphism.
 
@@ -103,7 +103,7 @@ Racket is a multi-paradigm programming langauge, below are listed supported para
 
 * Language Oriented Programming: Racket has a powerful macro system that enables the creation of domain-specific languages and the extension of the language itself.
 
-* Language Oriented Programming (LOP): Racket supports LOP, this means that within the racket ennvironement we can create a new programming language. These smaller created languages are usually domain-specific for solving specificed problems.
+* Language Oriented Programming (LOP): Racket supports LOP, this means that within the racket environment we can create a new programming language. These smaller created languages are usually domain-specific for solving specified problems.
 
 # Under the hood
 
