@@ -13,9 +13,9 @@
  function block)
  ```
  ## Commenting
- In racket we use ; to create single line comments and we use #|/|# for multi line commenting
+ In racket we use ; to create single-line comments and we use #|/|# for multi-line commenting
  ```
- ; this is a single line comment
+ ; this is a single-line comment
  ```
  ```
  #|
@@ -24,7 +24,7 @@ multi-line comment
 |#
 ```
  ## Looping/Iteration
- Looping in racket is mainly done in the form of recursion, below is a basic example how looping through a list would be done in racket using recursion
+ Looping in racket is mainly done in the form of recursion, below is a basic example of how looping through a list would be done in racket using recursion
  ```
 #lang racket
 (define (loop-list lst)
@@ -35,7 +35,7 @@ multi-line comment
       (loop-list (cdr lst))))) ; recurse on the rest of the list
  ```
  ## Lambda expressions
- In racket, a lambda expression is way to define an anonymous function, an anonymous function is a function without a name. The syntax to create a lambda function is as follows:
+ In racket, a lambda expression is a way to define an anonymous function, an anonymous function is a function without a name. The syntax to create a lambda function is as follows:
  ```
 (lambda (parameter1 parameter2 ...) body)
  ```
@@ -81,7 +81,7 @@ Below are functions that can be used on lists:
 Vectors are similar to lists, the main differences are that they have a fixed size and their elements can be of any type.
 ![Example of a vector](https://cs.uwaterloo.ca/~plragde/flaneries/FICS2/vector-racket.png)
 ## Sets
-A set is a collection of unique values, they can be used to remove duplicates.
+A set is a collection of unique values, that can be used to remove duplicates.
 ## Stacks
 A stack follows the LIFO approach (Last In First Out). Similar to queues we will be using the push() and pop() methods. The push() method will be used to add elements to the stack and the pop() method will be used to remove elements from the stack 
 ![Example of a Stack](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20221219100314/stack.drawio2.png)
@@ -97,13 +97,13 @@ Racket is a multi-paradigm programming language, below are listed supported para
 
 * Functional programming: Racket is a functional programming language, this programming paradigm uses the idea of "pure" functions, these functions do not have any side effects and will always return the same output for the given input. Functions are treated as first-class objects.
 
-* Object-oriented programming (OOP): Racket also has support for OOP. You can create classes, have inheritance and polymorphism.
+* Object-oriented programming (OOP): Racket also has support for OOP. You can create classes, and have inheritance and polymorphism.
 
-* Imperative programming: Racket supports imperative programming with mutable state, loops, and conditional statements.
+* Imperative programming: Racket supports imperative programming with mutable states, loops, and conditional statements.
 
-* Language Oriented Programming: Racket has a powerful macro system that enables the creation of domain-specific languages and the extension of the language itself.
+* Language-Oriented Programming: Racket has a powerful macro system that enables the creation of domain-specific languages and the extension of the language itself.
 
-* Language Oriented Programming (LOP): Racket supports LOP, this means that within the racket environment we can create a new programming language. These smaller created languages are usually domain-specific for solving specified problems.
+* Language Oriented Programming (LOP): Racket supports LOP, which means that within the racket environment, we can create a new programming language. These smaller created languages are usually domain-specific for solving specified problems.
 
 # Under the hood
 Racket is a dialect of the language lisp which is a descendant of the Scheme.
