@@ -108,6 +108,8 @@ Racket is a multi-paradigm programming language, below are listed supported para
 # Under the hood
 Racket is a dialect of the language lisp which is a descendant of the Scheme.
 
+Racket is implemented in C, and its core interpreter is written in a language named "C to Scheme" otherwise known as CS2. This CS2 code is compiled into C code and linked with C libraries to create a Racket executable.
+
 # Overall Thoughts
 I don't think I can say that I enjoyed programming in Racket. I think this is mainly due to the fact that the syntax is different from what I had previously done which made learning racket tough. As well, Racket has little documentation compared to the previous languages we have done in the class so far. I found the racket documentation not super useful so I was mainly on my own when it came to figuring out various things about the language.
 # References
