@@ -116,3 +116,5 @@ https://docs.racket-lang.org/guide/Lists__Iteration__and_Recursion.html
 https://en.wikipedia.org/wiki/Imperative_programming
 
 https://en.wikipedia.org/wiki/Language-oriented_programming
+
+https://docs.racket-lang.org/inside/im_memoryalloc.html#:~:text=Garbage%20collection%20can%20occur%20during,Types%20never%20trigger%20a%20collection.
