@@ -78,10 +78,17 @@ Below are functions that can be used on lists:
 ```
 
 ## Vectors
-## Hash Tables
+Vectors are similar to lists, the main differences are that they have a fixed size and their elements can be of any type.
+![Example of a vector](https://cs.uwaterloo.ca/~plragde/flaneries/FICS2/vector-racket.png)
 ## Sets
-## Stacks/Queues
-## Trees
+A set is a collection of unique values, they can be used to remove duplicates.
+## Stacks
+A stack follows the LIFO approach (Last In First Out). Similar to queues we will be using the push() and pop() methods. The push() method will be used to add elements to the stack and the pop() method will be used to remove elements from the stack 
+![Example of a Stack](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20221219100314/stack.drawio2.png)
+## Tree
+Trees are hierarchical data structures. Meaning that, all the nodes of a tree start from the initial "root" node. This is the very first node that is added to our tree structure. As we add nodes to our tree structure, the tree will grow downwards. Each node in the tree can hold a value(s).
+![Tree example](https://media.geeksforgeeks.org/wp-content/uploads/20221124153129/Treedatastructure.png)
+
 
 
 
