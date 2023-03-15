@@ -106,7 +106,7 @@ Racket is a multi-paradigm programming language, below are listed supported para
 * Language Oriented Programming (LOP): Racket supports LOP, this means that within the racket environment we can create a new programming language. These smaller created languages are usually domain-specific for solving specified problems.
 
 # Under the hood
-
+Racket is a dialect of the language lisp which is a descendant of the Scheme.
 
 # References
 https://docs.racket-lang.org/guide/Lists__Iteration__and_Recursion.html
