@@ -8,8 +8,8 @@ Declaring variables in Matlab is similar to python, because Matlab is a weakly t
   ```
 
  This sets the value of A to 10. We can also choose to remove the semi-colons if we want to print the value of A to the console. 
- [With semi-colons](https://ibb.co/wRj78ty)
- [Without semi-colons](https://ibb.co/wRj78ty)
+ ![With semi-colons](https://ibb.co/wRj78ty)
+ ![Without semi-colons](https://ibb.co/wRj78ty)
 ## Commenting
 ### Single Line commenting
 To comment text in matlab we use the "%" symbol
