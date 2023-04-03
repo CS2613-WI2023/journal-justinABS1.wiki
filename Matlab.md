@@ -61,9 +61,14 @@ Matlab has 4 types of functions
 explain their differences and give some code examples on creating them
 ## Math
 Here is some syntax to perform basic mathematical operations:
+```matlab
+a = 10 + 10; % returns 20
+b = 10 - 5; % returns 5 
+c = 10 * 5; % returns 50
+d = 10/5; % returns 2
+```
+We can find a couple more examples of built in mathematical functions [here](https://lo.unisa.edu.au/mod/book/view.php?id=466676&chapterid=74938).
 
-## show off some built in functions
-Because Matlab is designed for engineers and scientists, Matlab has a plethora of built in math functions, here are some examples:
 # Data Structures and Libraries
 ## 
 ## Libraries
@@ -79,3 +84,5 @@ https://www.mathworks.com/help/matlab/matlab_prog/anonymous-functions.html
 https://www.mathworks.com/help/matlab/matlab_prog/local-functions.html
 
 https://www.mathworks.com/help/matlab/matlab_prog/nested-functions.html
+
+https://lo.unisa.edu.au/mod/book/view.php?id=466676&chapterid=74938
