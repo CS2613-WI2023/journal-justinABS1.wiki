@@ -103,10 +103,23 @@ This would create a table that would look like this:
     "Brown"      49     true        64       119       122     80  
 ```
 
-It is important to note that Matlab can implement a ton more data structures but I have already covered a decent amount of them and think it would be redundant to include them here.
+It is important to note that Matlab can implement a lots more data structures but I have already covered a decent amount of them in past journals and think it would be redundant to include them here.
 ## Libraries
+Matlab has a plethora of libraries and tool boxes that are available to users but I would like to focus on two of them that I find interesting
 ### Simulink
+Simulink is a graphical programming environment that is used for modeling, simulating, and analyzing dynamic systems. Simulink uses block diagrams to model systems. Block diagrams are essentially a way to graphically represent various systems through the use of blocks, arrows and signals. Each block will represent a mathematical operation (addition,substraction,deriviatives,integration,etc). 
+
+Once a system is created in Simulink, the user can simulate the behavior of the system. This involves specifiying various inputs/initial conditions, the user will then be able to observe how their system reacts over a period of time. This means that various analyzation tools such as: linearization, optimization and senstivity analysis can be done on the system.
+
+Simulink is a powerful tool that is used a lot of todays industries (automotive,aerospace,control systems).
+
+Example of a control system done in Simulink:
+![Control System in Simulink](https://ctms.engin.umich.edu/CTMS/Content/Introduction/Simulink/Control/figures/inoutv.png)
+
+Wind turbine simulation done in Simulink
+![wind turbine](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Simulink_model_of_a_wind_turbine.tif/lossy-page1-1200px-Simulink_model_of_a_wind_turbine.tif.jpg)
 ### Machine learning libraries
+Another library I would like to touch on is the built-in Matlab machine learning libraries.
 # Supported Paradigms
 
 # Under the hood
@@ -128,3 +141,4 @@ https://www.mathworks.com/help/simulink/
 
 https://www.mathworks.com/help/matlab/matlab_prog/create-a-table.html
 
+https://en.wikipedia.org/wiki/Simulink
