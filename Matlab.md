@@ -71,11 +71,36 @@ We can find a couple more examples of built in mathematical functions [here](htt
 
 # Data Structures and Libraries
 ## Data Structures
-### Matrices
 ### Arrays
-### Cell Arrays
-### Stacks/Queues
-### Time Series
+An array is a collection of elements of the same type arranged in a specific order. MATLAB supports several types of arrays such as numeric arrays, character arrays, and logical arrays. It is important to note that in a lot of programming langauges the indexing of arrays starts at 0, but in Matlab indexing starts at 1.
+### Matrices
+A matrix is essentially a two-dimensional array where we can identify each element by a pair of indices, usually known as rows and columns.
+
+### Tables 
+A table is a data structure that stores data in columns, where each column can have different types of data. Here is an example of a table:
+```matlab
+LastName = ["Sanchez";"Johnson";"Zhang";"Diaz";"Brown"];
+Age = [38;43;38;40;49];
+Smoker = [true;false;true;false;true];
+Height = [71;69;64;67;64];
+Weight = [176;163;131;133;119];
+BloodPressure = [124 93; 109 77; 125 83; 117 75; 122 80];
+patients = table(LastName,Age,Smoker,Height,Weight,BloodPressure)
+
+```
+This would create a table that would look like this:
+```
+    LastName     Age    Smoker    Height    Weight    BloodPressure
+    _________    ___    ______    ______    ______    _____________
+
+    "Sanchez"    38     true        71       176       124     93  
+    "Johnson"    43     false       69       163       109     77  
+    "Zhang"      38     true        64       131       125     83  
+    "Diaz"       40     false       67       133       117     75  
+    "Brown"      49     true        64       119       122     80  
+```
+
+It is important to note that Matlab can implement a ton more data structures but I have already covered a decent amount of them and think it would be redundant to include them here.
 ## Libraries
 ### Simulink
 ### Machine learning libraries
@@ -97,4 +122,6 @@ https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html
 https://www.mathworks.com/products/simulink.html
 
 https://www.mathworks.com/help/simulink/
+
+https://www.mathworks.com/help/matlab/matlab_prog/create-a-table.html
 
