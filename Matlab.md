@@ -70,7 +70,12 @@ d = 10/5; % returns 2
 We can find a couple more examples of built in mathematical functions [here](https://lo.unisa.edu.au/mod/book/view.php?id=466676&chapterid=74938).
 
 # Data Structures and Libraries
-## 
+## Data Structures
+### Matrices
+### Arrays
+### Cell Arrays
+### Stacks/Queues
+### Time Series
 ## Libraries
 ### Simulink
 ### Machine learning libraries
@@ -86,3 +91,10 @@ https://www.mathworks.com/help/matlab/matlab_prog/local-functions.html
 https://www.mathworks.com/help/matlab/matlab_prog/nested-functions.html
 
 https://lo.unisa.edu.au/mod/book/view.php?id=466676&chapterid=74938
+
+https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html
+
+https://www.mathworks.com/products/simulink.html
+
+https://www.mathworks.com/help/simulink/
+
