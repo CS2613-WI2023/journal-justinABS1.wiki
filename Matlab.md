@@ -72,10 +72,13 @@ We can find a couple more examples of built in mathematical functions [here](htt
 # Data Structures and Libraries
 ## Data Structures
 ### Arrays
-An array is a collection of elements of the same type arranged in a specific order. MATLAB supports several types of arrays such as numeric arrays, character arrays, and logical arrays. It is important to note that in a lot of programming langauges the indexing of arrays starts at 0, but in Matlab indexing starts at 1.
+An array is a collection of elements of the same type arranged in a specific order. MATLAB supports several types of arrays such as numeric arrays, character arrays, and logical arrays. Example of array:
+![array example](https://media.geeksforgeeks.org/wp-content/uploads/20220721080308/array.png)
+It is important to note that in Matlab indexing does **not** start at 0 but instead starts at 1.
 ### Matrices
-A matrix is essentially a two-dimensional array where we can identify each element by a pair of indices, usually known as rows and columns.
+A matrix is essentially a two-dimensional array where we can identify each element by a pair of indices, usually known as rows and columns. Example of matrix:
 
+![example of a matrix](https://www.mathworks.com/company/newsletters/articles/matrix-indexing-in-matlab/_jcr_content/mainParsys/image_0.adapt.full.medium.gif/1469941402384.gif)
 ### Tables 
 A table is a data structure that stores data in columns, where each column can have different types of data. Here is an example of a table:
 ```matlab
