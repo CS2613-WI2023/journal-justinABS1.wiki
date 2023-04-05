@@ -194,7 +194,12 @@ toc;
 matlabpool close
 ```
 ## Symbolic
-This paradigm involves writing code that can manipulate its own formulas and program components as if they were plain data. This means Matlab supports coding in mathematical operations, symbolic equation solving and symbolic differentiation/integration and can handle various mathematical operands. Using symbolic programming we can define this piecewise function:
+This paradigm involves writing code that can manipulate its own
+formulas and program components as if they were plain data. This 
+means Matlab supports coding in mathematical operations, symbolic 
+equation solving and symbolic differentiation/integration and can 
+handle various mathematical operands. Using symbolic programming 
+we can define this piecewise function:
 ![](https://i.ibb.co/JrYFv92/Screenshot-2023-04-05-144852.png) 
 
 as the following: 
@@ -208,7 +213,15 @@ Pe = piecewise(u < u_c, 0, u_c <= u <= u_r, C_1 + C_2 * u^k, (u_r <= u) <= u_f, 
 # Under the hood
 
 # Final thoughts
-I really enjoyed Matlab, I think this is my second favorite next to Python. Matlab's syntax is rather simple making learning this language enjoyable. Not to mention, the Matlab documentation is really well done, there might not be a ton of video support regarding Matlab, but their official documentation/forums are extremely helpful. I think I will continue to learn Matlab as I find the Computer Vision/Machine learning libraries really interesting. Although, I could probably learn those in Python just as easily.
+I really enjoyed Matlab, I think this is my second favorite next 
+to Python. Matlab's syntax is rather simple making learning this 
+language enjoyable. Not to mention, the Matlab documentation is 
+really well done, there might not be a ton of video support 
+regarding Matlab, but their official documentation/forums are 
+extremely helpful. I think I will continue to learn Matlab as I 
+find the Computer Vision/Machine learning libraries really 
+interesting. Although, I could probably learn those in Python just 
+as easily.
 # References
 https://www.mathworks.com/help/matlab/matlab_prog/anonymous-functions.html
 
