@@ -1,5 +1,6 @@
 Matlab is a weakly typed matrix-based programming language designed to analyze and design various systems/products for scientists and engineers.
 # Syntax and Semantics
+add matrix creation, loops
 ## Declaring Variables
 Declaring variables in Matlab is similar to python, because Matlab is a weakly typed language we do not need to specify the data type of the variable:
 
@@ -70,16 +71,16 @@ d = 10/5; % returns 2
 We can find a couple more examples of built in mathematical functions [here](https://lo.unisa.edu.au/mod/book/view.php?id=466676&chapterid=74938).
 
 # Data Structures and Libraries
-## Data Structures
-### Arrays
+## **Data Structures**
+### **Arrays**
 An array is a collection of elements of the same type arranged in a specific order. MATLAB supports several types of arrays such as numeric arrays, character arrays, and logical arrays. Example of array:
 ![array example](https://media.geeksforgeeks.org/wp-content/uploads/20220721080308/array.png)
 It is important to note that in Matlab indexing does **not** start at 0 but instead starts at 1.
-### Matrices
+### **Matrices**
 A matrix is essentially a two-dimensional array where we can identify each element by a pair of indices, usually known as rows and columns. Example of matrix:
 
 ![example of a matrix](https://www.mathworks.com/company/newsletters/articles/matrix-indexing-in-matlab/_jcr_content/mainParsys/image_0.adapt.full.medium.gif/1469941402384.gif)
-### Tables 
+### **Tables** 
 A table is a data structure that stores data in columns, where each column can have different types of data. Here is an example of a table:
 ```matlab
 LastName = ["Sanchez";"Johnson";"Zhang";"Diaz";"Brown"];
@@ -104,9 +105,9 @@ This would create a table that would look like this:
 ```
 
 It is important to note that Matlab can implement a lots more data structures but I have already covered a decent amount of them in past journals and think it would be redundant to include them here.
-## Libraries
+## **Libraries**
 Matlab has a plethora of libraries and tool boxes that are available to users but I would like to focus on two of them that I find interesting
-### Simulink
+### **Simulink**
 Simulink is a graphical programming environment that is used for modeling, simulating, and analyzing dynamic systems. Simulink uses block diagrams to model systems. Block diagrams are essentially a way to graphically represent various systems through the use of blocks, arrows and signals. Each block will represent a mathematical operation (addition,substraction,deriviatives,integration,etc). 
 
 Once a system is created in Simulink, the user can simulate the behavior of the system. This involves specifiying various inputs/initial conditions, the user will then be able to observe how their system reacts over a period of time. This means that various analyzation tools such as: linearization, optimization and senstivity analysis can be done on the system.
@@ -118,12 +119,34 @@ Example of a control system done in Simulink:
 
 Wind turbine simulation done in Simulink
 ![wind turbine](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Simulink_model_of_a_wind_turbine.tif/lossy-page1-1200px-Simulink_model_of_a_wind_turbine.tif.jpg)
-### Machine learning libraries
-Another library I would like to touch on is the built-in Matlab machine learning libraries.
+### **Statistics and Machine Learning Toolbox:**
+This toolbox provides a variety of functions for data preprocessing, feature extraction, model training, and model evaluation. 
+
+It also includes algorithms such as: 
+* linear regression
+* logistic regression
+* decision trees
+* k-nearest neighbors
+* k-means clustering
+* etc.
+### **Computer Vision Toolbox**
+This toolbox enables users to process images, process videos, etc. This is useful because it can be used in machine learning applications. 
+
+This toolbox inclues functions for: 
+* Image filtering
+* Feature extraction
+* Object detection
+* Object traction
+* Optical flow
+* etc.
+
+This toolbox also offers pre-trained models for object recognition.
 # Supported Paradigms
 
 # Under the hood
 
+# Final thoughts
+I really enjoyed Matlab, I think this is my second favorite next to Python. Matlab's syntax is rather simple making learning this language enjoyable. Not to mention, the Matlab documentation is really well done, there might not be a ton of video support regarding Matlab, but their official documentation/forums are extremely helpful. I think I will continue to learn Matlab as I find the Computer Vision/Machine learning libraries really interesting. Although, I could probably learn those in Python just as easily.
 # References
 https://www.mathworks.com/help/matlab/matlab_prog/anonymous-functions.html
 
@@ -142,3 +165,11 @@ https://www.mathworks.com/help/simulink/
 https://www.mathworks.com/help/matlab/matlab_prog/create-a-table.html
 
 https://en.wikipedia.org/wiki/Simulink
+
+https://www.mathworks.com/products/statistics.html
+
+https://www.mathworks.com/help/stats/
+
+https://www.mathworks.com/products/computer-vision.html
+
+https://www.mathworks.com/help/vision/
