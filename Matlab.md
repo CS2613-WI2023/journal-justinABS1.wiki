@@ -196,10 +196,8 @@ matlabpool close
 ## Symbolic
 This paradigm involves writing code that can manipulate its own
 formulas and program components as if they were plain data. This 
-means Matlab supports coding in mathematical operations, symbolic 
-equation solving and symbolic differentiation/integration and can 
-handle various mathematical operands. Using symbolic programming 
-we can define this piecewise function:
+means Matlab supports coding in mathematical operations, 
+symbolic equation solving and symbolic differentiation/integration and can handle various mathematical operands. Using symbolic programming we can define this piecewise function:
 ![](https://i.ibb.co/JrYFv92/Screenshot-2023-04-05-144852.png) 
 
 as the following: 
