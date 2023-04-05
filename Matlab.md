@@ -1,21 +1,51 @@
 Matlab is a weakly typed matrix-based programming language designed to analyze and design various systems/products for scientists and engineers.
 # Syntax and Semantics
-add matrix creation, loops
 ## Declaring Variables
-Declaring variables in Matlab is similar to python, because Matlab is a weakly typed language we do not need to specify the data type of the variable:
+Declaring variables in Matlab is similar to Python, because Matlab is a weakly typed language we do not need to specify the data type of the variable:
 
  ```matlab
  A = 10;
   ```
 
  This sets the value of A to 10. We can also choose to remove the semi-colons if we want to print the value of A to the console. 
- [With semi-colons](https://ibb.co/wRj78ty)
- [Without semi-colons](https://ibb.co/wRj78ty)
+## Loops
+In Matlab we can loop through various data structures, here is the basic syntax of a couple of loops in Matlab:
+```matlab
+% Loop from 1 to 5 and print each number
+for i = 1:5
+    disp(i);
+end
+```
+```matlab
+% Loop while x is less than 10 and increment x by 2 in each iteration
+x = 1;
+while x < 10
+    disp(x);
+    x = x + 2;
+end
+```
+```matlab
+% Loop from 1 to 10 with a step of 2 and print each number
+for i = 1:2:10
+    disp(i);
+end
+```
+
+## Matrices 
+Matlab is a matrix-based language, so it would be useful to know how to create a matrix:
+```matlab
+% Create a 3x3 matrix filled with zeros
+matrix = zeros(3, 3);
+```
+```matlab
+% Create a 2x4 matrix filled with random values
+matrix = rand(2, 4);
+```
 ## Commenting
 ### Single Line commenting
-To comment text in matlab we use the "%" symbol
+To comment on text in matlab we use the "%" symbol
 ```matlab
-% A = 10 this will do nothing because it is commented
+% A = 10 This will do nothing because it is commented
 A = 10; % not commented out, A = 10
 ```
 ### Multi-line comments
@@ -30,12 +60,12 @@ comment
 ```
 ## Functions
 Matlab has 4 types of functions
-1. Anonymous functions: These functions are not stored in the program file but are actually associated with a variable. These functions accept multiple inputs and will return one output ex: 
+1. Anonymous functions: These functions are not stored in the program file but are associated with a variable. These functions accept multiple inputs and will return one output ex: 
     ```matlab
     sqr = @(x) x.^2; % creating the function
     a = sqr(5) % returns 25
     ```
-2. Local Functions: These are just like your basic functions that you would find in a python or java program. It is important to note that these local functions need to be written in the last line of the file.
+2. Local Functions: These are just like basic functions that you would find in a Python or Java program. It is important to note that these local functions need to be written in the last line of the file.
     ```matlab
         function a = mymean(v,n)
         % MYMEAN Example of a local function.
@@ -43,7 +73,7 @@ Matlab has 4 types of functions
         a = sum(v)/n;
         end
     ```
-3. Nested functions: A nested function is completely contained within an another parent function. These functions can access and modify variables defined within their parent functions. 
+3. Nested functions: A nested function is completely contained within another parent function. These functions can access and modify variables defined within their parent functions. 
     ```matlab
     function parent
     disp('This is the parent function')
@@ -57,9 +87,8 @@ Matlab has 4 types of functions
 
     ```
 
-4. Private Functions: Mainly used to limit the scope of a function. To create these functions you need to store the file itself iwthin a subfolder with the name `private`. This makes the function only available to other functions/scripts in the folder immediately above `private`.
+4. Private Functions: Mainly used to limit the scope of a function. To create these functions you need to store the file itself within a subfolder with the name `private`. This makes the function only available to other functions/scripts in the folder immediately above `private`.
 
-explain their differences and give some code examples on creating them
 ## Math
 Here is some syntax to perform basic mathematical operations:
 ```matlab
@@ -68,16 +97,16 @@ b = 10 - 5; % returns 5
 c = 10 * 5; % returns 50
 d = 10/5; % returns 2
 ```
-We can find a couple more examples of built in mathematical functions [here](https://lo.unisa.edu.au/mod/book/view.php?id=466676&chapterid=74938).
+We can find a couple more examples of built-in mathematical functions [here](https://lo.unisa.edu.au/mod/book/view.php?id=466676&chapterid=74938).
 
 # Data Structures and Libraries
 ## **Data Structures**
 ### **Arrays**
-An array is a collection of elements of the same type arranged in a specific order. MATLAB supports several types of arrays such as numeric arrays, character arrays, and logical arrays. Example of array:
+An array is a collection of elements of the same type arranged in a specific order. MATLAB supports several types of arrays such as numeric arrays, character arrays, and logical arrays. Example of an array:
 ![array example](https://media.geeksforgeeks.org/wp-content/uploads/20220721080308/array.png)
 It is important to note that in Matlab indexing does **not** start at 0 but instead starts at 1.
 ### **Matrices**
-A matrix is essentially a two-dimensional array where we can identify each element by a pair of indices, usually known as rows and columns. Example of matrix:
+A matrix is essentially a two-dimensional array where we can identify each element by a pair of indices, usually known as rows and columns. Example of a matrix:
 
 ![example of a matrix](https://www.mathworks.com/company/newsletters/articles/matrix-indexing-in-matlab/_jcr_content/mainParsys/image_0.adapt.full.medium.gif/1469941402384.gif)
 ### **Tables** 
@@ -104,15 +133,15 @@ This would create a table that would look like this:
     "Brown"      49     true        64       119       122     80  
 ```
 
-It is important to note that Matlab can implement a lots more data structures but I have already covered a decent amount of them in past journals and think it would be redundant to include them here.
+It is important to note that Matlab can implement a lot more data structures but I have already covered a decent amount of them in past journals and think it would be redundant to include them here.
 ## **Libraries**
-Matlab has a plethora of libraries and tool boxes that are available to users but I would like to focus on two of them that I find interesting
+Matlab has a plethora of libraries and toolboxes that are available to users but I would like to focus on two of them that I find interesting
 ### **Simulink**
-Simulink is a graphical programming environment that is used for modeling, simulating, and analyzing dynamic systems. Simulink uses block diagrams to model systems. Block diagrams are essentially a way to graphically represent various systems through the use of blocks, arrows and signals. Each block will represent a mathematical operation (addition,substraction,deriviatives,integration,etc). 
+Simulink is a graphical programming environment that is used for modeling, simulating, and analyzing dynamic systems. Simulink uses block diagrams to model systems. Block diagrams are essentially a way to graphically represent various systems through the use of blocks, arrows, and signals. Each block will represent a mathematical operation (addition, subtraction, derivatives, integration, etc). 
 
-Once a system is created in Simulink, the user can simulate the behavior of the system. This involves specifiying various inputs/initial conditions, the user will then be able to observe how their system reacts over a period of time. This means that various analyzation tools such as: linearization, optimization and senstivity analysis can be done on the system.
+Once a system is created in Simulink, the user can simulate the behavior of the system. This involves specifying various inputs/initial conditions, the user will then be able to observe how their system reacts over some time. This means that various analysis tools such as linearization, optimization, and sensitivity analysis can be done on the system.
 
-Simulink is a powerful tool that is used a lot of todays industries (automotive,aerospace,control systems).
+Simulink is a powerful tool that is used a lot in today's industries (automotive, aerospace, control systems).
 
 Example of a control system done in Simulink:
 ![Control System in Simulink](https://ctms.engin.umich.edu/CTMS/Content/Introduction/Simulink/Control/figures/inoutv.png)
@@ -132,7 +161,7 @@ It also includes algorithms such as:
 ### **Computer Vision Toolbox**
 This toolbox enables users to process images, process videos, etc. This is useful because it can be used in machine learning applications. 
 
-This toolbox inclues functions for: 
+This toolbox includes functions for: 
 * Image filtering
 * Feature extraction
 * Object detection
@@ -171,7 +200,7 @@ which update the running state of the program. (Wikipedia)
 
 ## Parallel
 Parallel programming involves code that is able to be executed 
-concurrently with multiple processsors/threads. Matlab can support 
+concurrently with multiple processors/threads. Matlab can support 
 this paradigm using its Computing Toolbox, this toolbox provides 
 functions/tools for parallel computing. Example of loops running 
 in parallel.
@@ -197,7 +226,7 @@ matlabpool close
 This paradigm involves writing code that can manipulate its own
 formulas and program components as if they were plain data. This 
 means Matlab supports coding in mathematical operations, 
-symbolic equation solving and symbolic differentiation/integration and can handle various mathematical operands. Using symbolic programming we can define this:
+symbolic equation solving, and symbolic differentiation/integration and can handle various mathematical operands. Using symbolic programming we can define this:
 ![](https://i.ibb.co/JrYFv92/Screenshot-2023-04-05-144852.png) 
 
 as the following: 
@@ -220,21 +249,21 @@ Under the hood, Matlab is implemented 3 languages:
 Matlab also uses Just-In-Time (JIT) compilation. The Matlab interpreter will read and interpret commands line-by-line. The interpreter then converts the Matlab code into abstract syntax trees (AST), these ASTs are used for further processing and are useful for optimization. 
 
 ## JIT compilation
-As previously mentioned, Matlab used JIT compiualtion, this compilation technique dynamically compiles Matlab code into machine code at runtime. This makes program execution more efficient. The machine code created by the JIT compilation is cached for future use. This cached code can be re-used to help improve the performance of Matlab code.
+As previously mentioned, Matlab used JIT compilation, this compilation technique dynamically compiles Matlab code into machine code at runtime. This makes program execution more efficient. The machine code created by the JIT compilation is cached for future use. This cached code can be re-used to help improve the performance of Matlab code.
 ## Memory Management
-Matlab has its own memory management system that manages memory allocation/deallocation. Matlab also has garbage collection, this will reclaim memory that is no longer being used, this helps prevent memory leakage and makes sure Matlab is using memory efficiently.
+Matlab has a memory management system that manages memory allocation/deallocation. Matlab also has garbage collection, which will reclaim memory that is no longer being used, this helps prevent memory leakage and makes sure Matlab is using memory efficiently.
 ## Matlab Compiler
 Matlab also has a compiler that can let you convert your Matlab code into executables that can be run on any computer even if Matlab is not yet installed. This works because the compiler will compile the Matlab code into machine code and will package the machine code into an executable.
 
 
 # Final thoughts
-I really enjoyed Matlab, I think this is my second favorite next 
+I enjoyed Matlab, I think this is my second favorite next 
 to Python. Matlab's syntax is rather simple making learning this 
 language enjoyable. Not to mention, the Matlab documentation is 
-really well done, there might not be a ton of video support 
+well done, there might not be a ton of video support 
 regarding Matlab, but their official documentation/forums are 
 extremely helpful. I think I will continue to learn Matlab as I 
-find the Computer Vision/Machine learning libraries really 
+find the Computer Vision/Machine learning libraries  
 interesting. Although, I could probably learn those in Python just 
 as easily.
 # References
@@ -284,3 +313,4 @@ https://www.mathworks.com/products/matlab/performance.html
 
 https://blogs.mathworks.com/loren/2006/05/10/memory-management-for-functions-and-variables/
 
+https://www.mathworks.com/help/matlab/matlab_prog/loop-control-statements.html
