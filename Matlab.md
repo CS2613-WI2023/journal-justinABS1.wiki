@@ -161,11 +161,20 @@ classdef sads
 end
 ```
 ## Functional Programming
-> In computer science, functional programming is a programming paradigm where programs are constructed by applying and composing functions. It is a declarative programming paradigm in which function definitions are trees of expressions that map values to other values, rather than a sequence of imperative statements which update the running state of the program. (Wikipedia)
+> In computer science, functional programming is a programming 
+paradigm where programs are constructed by applying and composing 
+functions. It is a declarative programming paradigm in which 
+function definitions are trees of expressions that map values to 
+other values, rather than a sequence of imperative statements 
+which update the running state of the program. (Wikipedia)
 
 
 ## Parallel
-Parallel programming involves code that is able to be executed concurrently with multiple processsors/threads. Matlab can support this paradigm using its Computing Toolbox, this toolbox provides functions/tools for parallel computing. Example of loops running in parallel.
+Parallel programming involves code that is able to be executed 
+concurrently with multiple processsors/threads. Matlab can support 
+this paradigm using its Computing Toolbox, this toolbox provides 
+functions/tools for parallel computing. Example of loops running 
+in parallel.
 ```matlab
 matlabpool open 2 % can adjust according to your resources
 N = 100;
