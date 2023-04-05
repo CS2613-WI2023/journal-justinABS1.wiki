@@ -197,7 +197,7 @@ matlabpool close
 This paradigm involves writing code that can manipulate its own
 formulas and program components as if they were plain data. This 
 means Matlab supports coding in mathematical operations, 
-symbolic equation solving and symbolic differentiation/integration and can handle various mathematical operands. Using symbolic programming we can define this piecewise function:
+symbolic equation solving and symbolic differentiation/integration and can handle various mathematical operands. Using symbolic programming we can define this:
 ![](https://i.ibb.co/JrYFv92/Screenshot-2023-04-05-144852.png) 
 
 as the following: 
@@ -209,6 +209,23 @@ Pe = piecewise(u < u_c, 0, u_c <= u <= u_r, C_1 + C_2 * u^k, (u_r <= u) <= u_f, 
 
 
 # Under the hood
+
+
+Under the hood, Matlab is implemented 3 languages:
+* C
+* C++
+* Java
+
+## Interpreter
+Matlab also uses Just-In-Time (JIT) compilation. The Matlab interpreter will read and interpret commands line-by-line. The interpreter then converts the Matlab code into abstract syntax trees (AST), these ASTs are used for further processing and are useful for optimization. 
+
+## JIT compilation
+As previously mentioned, Matlab used JIT compiualtion, this compilation technique dynamically compiles Matlab code into machine code at runtime. This makes program execution more efficient. The machine code created by the JIT compilation is cached for future use. This cached code can be re-used to help improve the performance of Matlab code.
+## Memory Management
+Matlab has its own memory management system that manages memory allocation/deallocation. Matlab also has garbage collection, this will reclaim memory that is no longer being used, this helps prevent memory leakage and makes sure Matlab is using memory efficiently.
+## Matlab Compiler
+Matlab also has a compiler that can let you convert your Matlab code into executables that can be run on any computer even if Matlab is not yet installed. This works because the compiler will compile the Matlab code into machine code and will package the machine code into an executable.
+
 
 # Final thoughts
 I really enjoyed Matlab, I think this is my second favorite next 
@@ -262,3 +279,8 @@ https://www.mathworks.com/help/parallel-computing/getting-started-with-parallel-
 https://www.mathworks.com/matlabcentral/fileexchange/22809-getting-started-with-parallel-computing-using-matlab
 
 https://www.mathworks.com/help/symbolic/evaluating-the-average-power-delivered-by-a-wind-turbine.html
+
+https://www.mathworks.com/products/matlab/performance.html
+
+https://blogs.mathworks.com/loren/2006/05/10/memory-management-for-functions-and-variables/
+
