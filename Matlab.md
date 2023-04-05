@@ -142,6 +142,59 @@ This toolbox inclues functions for:
 
 This toolbox also offers pre-trained models for object recognition.
 # Supported Paradigms
+MATLAB supports several programming paradigms, which are different approaches to writing code and organizing program logic. The main programming paradigms supported in MATLAB include:
+## Object-Oriented Programming
+Matlab supports object-oriented programming. This means programs can be written as collections of classes and objects, basic example of an object:
+```matlab
+classdef sads
+    % Sensor Array Data Set Class
+    properties
+        Wavelength
+        c = 3e8
+        NumSensors
+        NumSamples
+        Data
+        Spacing
+        SampleRate
+        Name
+    end
+end
+```
+## Functional Programming
+> In computer science, functional programming is a programming paradigm where programs are constructed by applying and composing functions. It is a declarative programming paradigm in which function definitions are trees of expressions that map values to other values, rather than a sequence of imperative statements which update the running state of the program. (Wikipedia)
+
+
+## Parallel
+Parallel programming involves code that is able to be executed concurrently with multiple processsors/threads. Matlab can support this paradigm using its Computing Toolbox, this toolbox provides functions/tools for parallel computing. Example of loops running in parallel.
+```matlab
+matlabpool open 2 % can adjust according to your resources
+N = 100;
+M = 200;
+a = zeros(N,1);
+tic;   %  serial (regular) for-loop
+for i = 1:N        
+    a(i) = a(i) + max(eig(rand(M)));
+end
+toc;
+tic;   %  parallel for-loop
+parfor i = 1:N
+    a(i) = a(i) + max(eig(rand(M)));
+end
+toc;
+ 
+matlabpool close
+```
+## Symbolic
+This paradigm involves writing code that can manipulate its own formulas and program components as if they were plain data. This means Matlab supports coding in mathematical operations, symbolic equation solving and symbolic differentiation/integration and can handle various mathematical operands. Using symbolic programming we can define this piecewise function:
+![](https://i.ibb.co/JrYFv92/Screenshot-2023-04-05-144852.png) 
+
+as the following: 
+```matlab
+% Define a piecewise function that described turbine power.
+syms Per C_1 C_2 k u u_c u_f u_r 
+Pe = piecewise(u < u_c, 0, u_c <= u <= u_r, C_1 + C_2 * u^k, (u_r <= u) <= u_f, Per, u_f < u, 0)
+```
+
 
 # Under the hood
 
@@ -173,3 +226,19 @@ https://www.mathworks.com/help/stats/
 https://www.mathworks.com/products/computer-vision.html
 
 https://www.mathworks.com/help/vision/
+
+https://en.wikipedia.org/wiki/Functional_programming
+
+https://www.mathworks.com/company/newsletters/articles/introduction-to-object-oriented-programming-in-matlab.html
+
+https://en.wikipedia.org/wiki/Symbolic_programming
+
+https://www.mathworks.com/products/parallel-computing.html
+
+https://en.wikipedia.org/wiki/Parallel_computing
+
+https://www.mathworks.com/help/parallel-computing/getting-started-with-parallel-computing-toolbox.html
+
+https://www.mathworks.com/matlabcentral/fileexchange/22809-getting-started-with-parallel-computing-using-matlab
+
+https://www.mathworks.com/help/symbolic/evaluating-the-average-power-delivered-by-a-wind-turbine.html
